@@ -1,6 +1,26 @@
 List of versions and their changes at C-Servers EagleKey.
 
-v3.16.11-v3.16.24
+v3.16.14-additional
+- Minor bugs caught and corrected without launch of a point release - November 8th to November 21st, 2026
+- Suspend/resume now recognizes CHV paths
+- Abuse suspensions: the error messaage now includes type of abuse and return time instead of a random EK error
+- Disk abuse: when raised, always resumes on BD even if a transient function fails
+- Internal option now exists to cut the Internet of a VM, but not suspend or terminate it - to be applied on minor-to-intermediate rule violations and on a case-by-case basis
+- An option was created to pause backups between VMs internally, resuming them on restart or direct action
+- Mailouts: archives now are saved not only at the original e-mail but also at EagleKey as a fallback, with personal data redacted. This ensures any failure of the e-mail provider does not impact the EK administrator's capacity of analyzing a situation or recalling an e-mail.
+- Introducing Traffic Map: a 7-day rolling map stating top destinations of the EK users per continent, city, country and network, in order to have a global perspective on usage at the provider's own ASN and globally (including servers not hosted/routing through the provider's ASN).
+- VintageVPS: reinforcement of pinned hardware profile and suppression of global virtualiation overrides
+- Migrations and rebuild: real-time detection CHV/QEMU, automatic reallocation of IPv4 IP to a different hypervisor if supported and selected explicitly upon migration, or automatic provisioning of a new IP if applicable; AsNoTracking persistence was corrected during rebuild.
+- A single source of truth now exists for CHV directories.
+- Changes to the diskabuse mechanism to a GiB/day and IOPS/MB criteria, including sampling of peaks
+- A helper now exists that continuously verifies for missing addresses on VMs and reapplies them if necessary, automatically.
+- CHV create now replaces leftover files from VMs instead of silently failing
+- Changes to CHV install mechanism
+- P2P/BT detection implemented with GNUPG key validation at the handshake level, essential for recieved DMCA complaints and for swift acting without executing any private access to the server of the user, on IPv4 and IPv6
+- New ek_script_vintage_host for VintageVPS host provisioning in Debian
+- New ek-fleet-peers-sync, ek-watchdog adjustment, and suppression of Control self-restart when a smoke test fails
+
+v3.16.11-v3.16.14
 - Bugs and improvements roundup - October 29th to November 7th, 2026
 - Implements disk abuse mechanisms, now enforced, and the first adjustments to them
 - Corrections to the CPU overusage and abuse mechanisms
