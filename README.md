@@ -127,12 +127,10 @@ The entire system, from Control Server to Hypervisors, is designed to be as mono
 # Current Status, Development Tools and Versioning
 Launched in-production as of June 27th, 2026, at version 1.3.0 (agent + control), and declared Stable. 
 
-As of 19-10-2026, EagleKey is now at version 3.5.0 (agent + control), declared Stable.
+As of 01-01-2027, EagleKey is now at version 4.0 (agent + control), declared Stable.
 
-Total rounds of security hardening completed: 23, including pentests, code inspection and multiple fixing rounds. Total number of counted operational functions: 200+. Parity with VirtFusion-counted functions: 85%.
+Total rounds of security hardening completed: 25, including pentests, code inspection and multiple fixing rounds. Total number of counted operational functions: 200+. Parity with VirtFusion-counted functions: 85%.
 
-Development Tools: Claude Opus 5.5 / Fable 5 / Opus 5 and 4.8 / Sonnet 5 and 4.6 (50%); Cursor Composer 2.5 (10%); ChatGPT 6 Astra / 6.1 and 5.6 Sol + Luna / 5.5 / Codex 5.3 (30%); DeepSeek v4/v4.1 (10%). Total lines: 160.000 (Control + Agent).
+Development Tools: Claude (50%); Cursor Composer 2.5 (5%); ChatGPT (30%); DeepSeek (5%); Gemini 4 (10%). Total lines: 160.000 (Control + Agent).
 
-Total development time (Code-to-Production): 23 days, 16h/day (368 hours). Total development time (Code + Project Planning): 41 days (400 hours) (metrics for 1.3.0)
-
-Total project usage of tokens, converted to USD, pre-subsidies: 6.756,70 USD (metrics for 1.3.0).
+Total project usage of tokens, converted to USD, pre-subsidies: over 10.000 USD (metrics for 4.0)
