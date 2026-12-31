@@ -104,7 +104,7 @@ The entire system, from Control Server to Hypervisors, is designed to be as mono
 
 - Semi-direct support for High Availability (CEPH/DRBD) and Latency-Sensitive features in controlled VMs: services maintained by the Client in two or more distinct locations can be replicated for automatic failover (internal feature). 
 
-- Dataset ptions for local (RAW and LVM Thin) and remote (CEPH and NFS) storage systems, and real-time backup management with system-specific format (.ekbak) and deployment through zstd and restic dedup + automatic encryption, separated between QEMU-based VMs and CHV-based VMs automatically and without any manual intervention required.
+- Dataset options for local (RAW and LVM Thin) and remote (CEPH and NFS) storage systems, and real-time backup management with system-specific format (.ekbak) and deployment through zstd and restic dedup + automatic encryption, separated between QEMU-based VMs and CHV-based VMs automatically and without any manual intervention required.
 
 - Launch of the "Observability" area: a one-stop shop for all inter-dedicated server and inter-VM data. Routed network abuse pattern tracking identification on "Traffic Flows", with potential abuse and clear abuse patterns communicated to admins every 12h at rolling times and easy, low-cost processing of such data with 7-day abuse pattern information retention, for easy management.
 
@@ -129,8 +129,8 @@ Launched in-production as of June 27th, 2026, at version 1.3.0 (agent + control)
 
 As of 01-01-2027, EagleKey is now at version 4.0 (agent + control), declared Stable.
 
-Total rounds of security hardening completed: 25, including pentests, code inspection and multiple fixing rounds. Total number of counted operational functions: 200+. Parity with VirtFusion-counted functions: 85%.
+Total rounds of security hardening completed: 25, including pentests, code inspection and multiple fixing rounds. Total number of counted operational functions: 200+. Parity with VirtFusion-counted functions: 88%.
 
 Development Tools: Claude (50%); Cursor Composer 2.5 (5%); ChatGPT (30%); DeepSeek (5%); Gemini 4 (10%). Total lines: 160.000 (Control + Agent).
 
-Total project usage of tokens, converted to USD, pre-subsidies: over 10.000 USD (metrics for 4.0)
+Total project usage of tokens, converted to USD, pre-subsidies: over 10.000 USD (metrics for 4.0).
