@@ -5,6 +5,7 @@ List of versions and their changes at C-Servers EagleKey.
 - Major: codebase and process separation of Admin and Client areas is now separated completely. An update or an issue on one or the other doesn't necessarily affect all areas anymore
 - Major: VintageVPS product line launched, hardware profiles improved, on-management panel improved. 3 Windows BYOL templates provided and 7 Linux templates provided (BYOL whenever necessary). Very significant, obssessively-focused performance and quality-of-life improvements on this QEMU-based product.
 - Major: kernel now provided custom for major CHV/KVM templates with EagleKey integration executed successfully with BBRv3
+- Major: interface creation now improved with name assignment and compatible with kernels 6.12.118 and later following a recent CVE that closed a gap more than 20 years old on the TAP creation that, if untreated, would have caused all CHV-based VMs to be unable to start once the hypervisor kernel was updated. Naming was entirely automatic and didn't provide 1 second of downtime.
 - Observability and logging improvements
 - Extension and improvement of eaglekey-ctrl, the CLI manager for the platform
 - Interconnections with the Live Chat and the WebStore improved
