@@ -1,5 +1,25 @@
 List of versions and their changes at C-Servers EagleKey.
 
+<b> 4.0 </b>
+- Significant version release launched on December 31st, 2026
+- Major: codebase and process separation of Admin and Client areas is now separated completely. An update or an issue on one or the other doesn't necessarily affect all areas anymore
+- Major: VintageVPS product line launched, hardware profiles improved, on-management panel improved. 3 Windows BYOL templates provided and 7 Linux templates provided (BYOL whenever necessary). Very significant, obssessively-focused performance and quality-of-life improvements on this QEMU-based product.
+- Major: kernel now provided custom for major CHV/KVM templates with EagleKey integration executed successfully with BBRv3
+- Observability and logging improvements
+- Extension and improvement of eaglekey-ctrl, the CLI manager for the platform
+- Interconnections with the Live Chat and the WebStore improved
+- New security audit and correspondent adjustments/fixing with the most recent models
+- Backup handling and management improved significantly mostly on concurrency tasks
+- Memory handling improvements (minor)
+- API significantly improved for resellers, modules to come soon (GA expected on Q1 2027)
+- Additional NAT-directed security improvements on traffic handling in order to avoid and detect DMCA-related issues
+- Mailouts: all of them now archived with in-GUI view and long-term retention cumulative with the SMTP provider's retention
+- IPMI and Redfish-related handling improvements with added code and E2E tested connectivity (for dedicated server deployments)
+- SR-IOV: now automatically verifies for pre-conditions for provisioning and automatically implements itself
+- BGP: now with (post-payment) semi-automated provisioning, pending RIPE API syncing and flag + menu to be activated at the billing module to be called fully automated.
+- Connectivity control-to-hypervisor can now be done either in IPv4 or IPv6 exclusively, which prevents partial connectivity losses.
+- One minor regression introduced: rDNS lost communication with the Bunny API. This is being worked on and will be addressed at a future point release.
+
 v3.16.14-additional
 - Minor bugs caught and corrected without launch of a point release - November 8th to November 21st, 2026
 - Suspend/resume now recognizes CHV paths
